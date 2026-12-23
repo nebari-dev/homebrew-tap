@@ -5,21 +5,21 @@
 class Skillsctl < Formula
   desc "CLI for discovering, installing, and publishing Claude Code skills"
   homepage "https://github.com/nebari-dev/skillsctl"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.0/skillsctl_0.3.0_darwin_amd64.tar.gz"
-      sha256 "cec3de699d986af508c03f2c43a6d5e83fa02fccfb2e5b18d1cd94b5ea1ce207"
+      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.1/skillsctl_0.3.1_darwin_amd64.tar.gz"
+      sha256 "b1579bd351553bb45d96ceb7e33aac1dff26e081f76810c4cc4b0ef4696c58ce"
 
       define_method(:install) do
         bin.install "skillsctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.0/skillsctl_0.3.0_darwin_arm64.tar.gz"
-      sha256 "5c98425066e9bda6937ad7114d6ea97435ce4de2bcc87ac490d35fc3dd0ff580"
+      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.1/skillsctl_0.3.1_darwin_arm64.tar.gz"
+      sha256 "d495c1fdb895d5c1fe4d0dae3fc2aebf7e47bdb0d91d9f09674755376138cad5"
 
       define_method(:install) do
         bin.install "skillsctl"
@@ -29,15 +29,15 @@ class Skillsctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.0/skillsctl_0.3.0_linux_amd64.tar.gz"
-      sha256 "62a0c83568f5e9b81f20f8e8cce47e56c6c16da7ce699d0f6a0a073a6226055a"
+      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.1/skillsctl_0.3.1_linux_amd64.tar.gz"
+      sha256 "284fcae14bfef5adf9108623c978bf312915a1a5106de3b883aef8c83692a8f0"
       define_method(:install) do
         bin.install "skillsctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.0/skillsctl_0.3.0_linux_arm64.tar.gz"
-      sha256 "a473cf4b86ef047a889c0a13b3c5f0b5a019caec343a6e4a7d01c73448c4d970"
+      url "https://github.com/nebari-dev/skillsctl/releases/download/v0.3.1/skillsctl_0.3.1_linux_arm64.tar.gz"
+      sha256 "0d24c1f39960094687d61225578cefe933723bfea00929b56a8d4e4f6e03e6cb"
       define_method(:install) do
         bin.install "skillsctl"
       end
