@@ -5,21 +5,21 @@
 class Frames < Formula
   desc "CLI for publishing, browsing, and resolving Nebari Frames"
   homepage "https://github.com/nebari-dev/nebari-frames"
-  version "0.1.11"
+  version "0.1.12"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.11/frames_0.1.11_darwin_amd64.tar.gz"
-      sha256 "e190a29e8b7d23a217cafb66db810b41f25497b9d6ff9dde390009d42e38c50d"
+      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.12/frames_0.1.12_darwin_amd64.tar.gz"
+      sha256 "d817ce9e21f12113d370f2e6e226dfbfc0f08803df4239f4a060ac959d9a04bb"
 
       define_method(:install) do
         bin.install "frames"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.11/frames_0.1.11_darwin_arm64.tar.gz"
-      sha256 "8ebb6cc78006ca7a7894155637c11b52a916226b94242c7cecb5f079aaf3ae95"
+      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.12/frames_0.1.12_darwin_arm64.tar.gz"
+      sha256 "eb25bd55f2ff2851c08f9775fb7fd1829c3f490653f3c142f31eac1051566b8e"
 
       define_method(:install) do
         bin.install "frames"
@@ -29,15 +29,15 @@ class Frames < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.11/frames_0.1.11_linux_amd64.tar.gz"
-      sha256 "c51952e430005800e32202baf76bd068877e73dfdf5c2cad7934fb986fbfdc2f"
+      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.12/frames_0.1.12_linux_amd64.tar.gz"
+      sha256 "ac97df461bef0cf949638963267f0bf16554cf12630b888458f2b4a1f023b00b"
       define_method(:install) do
         bin.install "frames"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.11/frames_0.1.11_linux_arm64.tar.gz"
-      sha256 "07400efae8943c73eae2a1e263cc1661cdbb75622cd5b270015f5d85c3228a67"
+      url "https://github.com/nebari-dev/nebari-frames/releases/download/v0.1.12/frames_0.1.12_linux_arm64.tar.gz"
+      sha256 "8a946e119ccc51f8dfe64d93159eedb26b6dbc0aa168dd2afad2f03e624f1e81"
       define_method(:install) do
         bin.install "frames"
       end
